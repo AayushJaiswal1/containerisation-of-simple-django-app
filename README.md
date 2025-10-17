@@ -14,14 +14,14 @@ Navigate to the 'cool_counters' Django project:
 cd simple-django-app/cool_counters
 ```
 
-Run migrations to update/create database
+Run docker build command to build the image
 ```
-python manage.py migrate
+docker build -t <Image name> .
 ```
 
-Run the Django development server
+Run docker run command to start the container
 ```
-python manage.py runserver
+docker run -d --name <container name> -p 8000:8000 <image name>
 ```
 
 Navigate to to http://127.0.0.1:8000
